@@ -1,0 +1,17 @@
+<html>
+<head>
+    <title>lala</title>
+    <style>
+        body{
+            background-color: red;
+            background-image:url("nature-3082832_1280.jpg") ;
+            background-repeat:space;
+            background-position:top left;
+            background-attachment:scroll;
+        }
+        </style>
+        </head>
+        <body>
+            Hello world
+        </body>
+        </html>
